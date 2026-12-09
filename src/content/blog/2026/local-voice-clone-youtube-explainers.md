@@ -1,10 +1,10 @@
 ---
 title: "I cloned my voice on a DGX Spark to narrate my YouTube videos"
 description: "I trained a voice model on an hour of my own recordings and used it to narrate two explainer videos drawn entirely in code."
-pubDatetime: 2026-12-03T10:00:00-08:00
+pubDatetime: 2026-12-09T12:00:00-08:00
 heroImage: "/posts/local-voice-clone-youtube-explainers/hero.jpg"
 tags: ["ai", "agents", "voice", "youtube", "developer-tools"]
-draft: true
+draft: false
 ---
 
 I wanted a YouTube channel I wouldn't appear in, narrated in a voice that sounded like me. I also wanted the recordings to stay on my own machines.
