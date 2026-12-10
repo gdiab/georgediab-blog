@@ -526,7 +526,8 @@ const wordCount = (post.body ?? "").split(/\s+/).length;
 </script>
 
 <style>
-  .youtube-embed-container {
+  /* The embed script creates these nodes, so they lack Astro's scope attribute. */
+  :global(.youtube-embed-container) {
     margin: 2rem 0;
     position: relative;
     width: 100%;
@@ -535,7 +536,7 @@ const wordCount = (post.body ?? "").split(/\s+/).length;
     overflow: hidden;
   }
 
-  .youtube-embed-container iframe {
+  :global(.youtube-embed-container iframe) {
     position: absolute;
     top: 0;
     left: 0;

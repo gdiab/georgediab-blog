@@ -5,6 +5,12 @@ pubDatetime: 2026-12-09T12:00:00-08:00
 heroImage: "/posts/local-voice-clone-youtube-explainers/hero.jpg"
 tags: ["ai", "agents", "voice", "youtube", "developer-tools"]
 draft: false
+agentSummary: "George trained an Apache-2.0 voice model, VoxCPM2, on about an hour of his own recordings on a DGX Spark and uses it to narrate faceless explainer videos drawn in code. He kept the recordings local after his agent read ElevenLabs' terms, which take a perpetual license to uploaded audio, and a Chrome clock-drift bug in his recorder cost him 46 takes. The model still can't be told which word to stress, so he rewords lines instead."
+agentPrompts:
+  - "How much clean audio do I need to fine-tune a local voice clone, and how should I record it?"
+  - "Which open text-to-speech models have licenses that allow a monetized YouTube channel?"
+  - "How do I check voice-clone recordings for dropouts before they go into training?"
+  - "Can I clone my voice without a GPU, and what are the privacy tradeoffs of hosted cloning or a rented GPU?"
 ---
 
 I wanted a YouTube channel I wouldn't appear in, narrated in a voice that sounded like me. I also wanted the recordings to stay on my own machines.
